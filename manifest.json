@@ -1,0 +1,25 @@
+{
+  "manifest_version": "0.2",
+  "name": "Lovense RemoteMCP",
+  "version": "1.0.0",
+  "description": "MCP for Lovense Remote",
+  "author": {
+    "name": "Lovense"
+  },
+  "server": {
+    "type": "python",
+    "entry_point": "RemoteMCP.py",
+    "mcp_config": {
+      "command": "python",
+      "args": [
+        "${__dirname}/RemoteMCP.py"
+      ],
+      "env": {
+        "PYTHONPATH": "${__dirname}/server/lib",
+        "GAME_MODE_IP": "10.0.0.90",
+        "GAME_MODE_PORT": "30010"
+      }
+    }
+  },
+  "license": "MIT"
+}
